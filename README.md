@@ -32,7 +32,6 @@ The project is divided into two parts, focusing on statistical analysis, data vi
   - Pandas
   - Matplotlib
   - SciPy
-  - Scikit-learn
 
 ## Installation
 
