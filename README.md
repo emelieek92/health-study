@@ -15,7 +15,6 @@ The project is divided into two parts, focusing on statistical analysis, data vi
 - Simulation of disease prevalence
 - Confidence intervals
 - Hypothesis testing
-- Statistical power analysis
 
 ## Part 2 – Advanced Analysis and Data Pipeline
 
@@ -48,9 +47,10 @@ python -m pip install -r requirements.txt
 health-study/
 │
 ├── data/
-│   └── health_study_dataset.csv
+│   └── health_study_data.csv
 │
 ├── report_health.ipynb
+├── health_utils.py
 ├── requirements.txt
 ├── README.md
 └── .gitignore
